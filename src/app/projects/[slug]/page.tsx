@@ -2,12 +2,11 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { getAllProjects, getProjectBySlug } from '@/lib/api';
-import type { Project } from '@/interfaces/project';
 
-export default async function Project(props: Params) {
+export default async function ProjectPage(props: Params) {
   const { slug } = await props.params;
 
-  const project: Project = getProjectBySlug(slug);
+  const project = getProjectBySlug(slug);
 
   if (!project) {
     return notFound();
@@ -57,10 +56,22 @@ export default async function Project(props: Params) {
             <p>{solution}</p>
           </div>
 
-          <a href={live} target="_blank" className="underline w-fit">
-            Live site
-          </a>
-          <a href={git} target="_blank" className="underline w-fit">
+          {live && (
+            <a
+              href={live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline w-fit"
+            >
+              Live site
+            </a>
+          )}
+          <a
+            href={git}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline w-fit"
+          >
             Source code
           </a>
         </article>

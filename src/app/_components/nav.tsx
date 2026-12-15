@@ -130,6 +130,7 @@ export default function Nav() {
           href="https://www.jordattebayo.dev"
           className="flex flex-row items-center gap-1 hover:underline"
           target="_blank"
+          rel="noopener noreferrer"
         >
           Blog
           <svg
