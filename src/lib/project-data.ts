@@ -72,7 +72,7 @@ export const projectData: Project[] = [
     features:
       'Local storage paired with service workers to hold planned data even after user exits the browser',
     tech: 'HTML, SASS, JavaScript, NodeJs, ExpressJS, Webpack, Babel',
-    live: 'http://jordattebayos-travel-planner.herokuapp.com/',
+    live: '',
     git: 'https://github.com/jordattebayo/Travel-Planner-App',
   },
   {
